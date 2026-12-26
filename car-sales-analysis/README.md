@@ -12,7 +12,7 @@ I built this from a project brief, using the sample sales data that came with it
 ![Overview page](dashboard-overview.png)
 
 ### Details page
-![Details page](dashboard-details.png)
+![Details page](details-overview.png)
 
 ## What the dashboard includes
 
