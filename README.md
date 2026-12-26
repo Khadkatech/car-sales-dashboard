@@ -9,10 +9,10 @@ I built this from a project brief, using the sample sales data that came with it
 ## Dashboard
 
 ### Overview page
-![Overview page](dashboard-overview.png)
+![Overview page](car-sales-analysis/dashboard-overview.png)
 
 ### Details page
-![Details page](details-overview.png)
+![Details page](car-sales-analysis/details-overview.png)
 
 ## What the dashboard includes
 
