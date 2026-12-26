@@ -65,7 +65,7 @@ I checked these headline figures against the raw data in Python, and they match 
 |---|---|
 | `car_sales_dashboard.pbix` | The Power BI report. Open it in Power BI Desktop. |
 | `car_sales_sample_no_personal_data.csv` | The sales data, with customer names, phone numbers, gender and income removed |
-| `dashboard_overview.png`, `dashboard_details.png` | Screenshots of the two pages |
+| `dashboard-overview.png`, `details-overview.png` | Screenshots of the two pages |
 
 ## Data
 
